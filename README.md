@@ -1,17 +1,17 @@
 # fazendados.sonhos
 TRABALHO lógica de programação
 
-# 🌸 Fazenda dos Sonhos — O Segredo da Floresta Encantada
+# Fazenda dos Sonhos — O Segredo da Floresta Encantada
 
 Um jogo interativo desenvolvido em linguagem C, no qual o jogador administra uma fazenda mágica, cuida de criaturas encantadas, cultiva plantas especiais e explora uma floresta misteriosa em busca de cristais mágicos.
 
-## ✨ Sobre o projeto
+##  Sobre o projeto
 
 A magia da Floresta Encantada está desaparecendo! Para restaurá-la, o jogador precisa cuidar da fazenda, administrar seus recursos, ajudar as fadas e encontrar três cristais mágicos para recuperar o Santuário.
 
 O projeto foi desenvolvido como atividade acadêmica, com o objetivo de aplicar conceitos fundamentais da programação em C de forma criativa e interativa.
 
-## 🎮 Funcionalidades
+## Funcionalidades
 
 - Consultar informações e recursos da fazenda.
 - Comprar e cuidar de animais mágicos.
@@ -22,7 +22,7 @@ O projeto foi desenvolvido como atividade acadêmica, com o objetivo de aplicar 
 - Descansar para recuperar energia.
 - Encontrar três cristais mágicos e restaurar o Santuário.
 
-## 🧚 Personagens e elementos mágicos
+##  Personagens e elementos mágicos
 
 **Animais:** unicórnio, ovelha das nuvens, dragão dourado, coelho lunar, pégaso e fênix.
 
@@ -30,7 +30,7 @@ O projeto foi desenvolvido como atividade acadêmica, com o objetivo de aplicar 
 
 **Plantas:** rosa de cristal, flor da lua, girassol solar, cogumelo encantado e orquídea estelar.
 
-## 💻 Tecnologias e conceitos utilizados
+##  Tecnologias e conceitos utilizados
 
 O projeto foi desenvolvido em linguagem C, utilizando:
 
@@ -44,7 +44,7 @@ O projeto foi desenvolvido em linguagem C, utilizando:
 - Estruturas de repetição (`for`, `while` e `do while`).
 - Validação de entradas do usuário.
 
-## ▶️ Como executar
+##  Como executar
 
 1. Faça o download ou clone este repositório.
 2. Abra o arquivo `fazenda_dos_sonhos.c` em uma IDE compatível com C.
@@ -69,7 +69,7 @@ No Windows:
 fazenda.exe
 ```
 
-## 🎯 Objetivo final
+##  Objetivo final
 
 Encontrar os três cristais mágicos, desenvolver a fazenda e restaurar o Santuário da Floresta Encantada!
 
